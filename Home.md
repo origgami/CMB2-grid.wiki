@@ -52,8 +52,7 @@ $row->addColumns(array($field1, $field2));
 
 **This is what you get using columns**
 
-![Image](assets/imgs/screenshot1.jpg)
-
+![Cmb2 Grid with bootstrap columns](https://raw.githubusercontent.com/origgami/CMB2-grid/master/assets/imgs/screenshot1.jpg)
 
 
 
