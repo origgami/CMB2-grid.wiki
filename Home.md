@@ -37,12 +37,16 @@ $field2 = $cmb->add_field(array(
 Now, create your columns like this:
 
 ```php
+if(!is_admin()){
+   return;
+}
 $cmb2Grid = new \Cmb2Grid\Grid\Cmb2Grid($cmb);
 $row = $cmb2Grid->addRow();
 $row->addColumns(array($field1, $field2));
 ```
 
 **OBS**
+- There is no need to load the grid code on frontend so I loaded all the grid classes on admin only. So **it is important to run the code only on admin side**, or the frontend will break. Just do like the example
 - If you want, you can opt to use the metabox and the field IDs also.
 - Currently the grid system is using a lite version of Twitter Bootstrap
 - You can create as much rows as you want
@@ -53,7 +57,6 @@ $row->addColumns(array($field1, $field2));
 **This is what you get using columns**
 
 ![Cmb2 Grid with bootstrap columns](https://raw.githubusercontent.com/origgami/CMB2-grid/master/assets/imgs/screenshot1.jpg)
-
 
 
 
