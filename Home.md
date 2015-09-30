@@ -1,5 +1,5 @@
 # CMB2-grid
-A grid system for Wordpress CMB2 library that allows the creation of columns for a better layout in the admin.
+A grid system for Wordpress [CMB2](https://github.com/WebDevStudios/cmb2) library that allows the creation of columns for a better layout in the admin.
 
 ## Installation
 
@@ -14,6 +14,7 @@ For now you have to install this as a WordPress plugin:
 Create your cmb2 metabox like you always do:
 
 ```php
+$prefix = '_yourprefix_demo_';
 $cmb = new_cmb2_box(array(
 	'id'			 => $prefix . 'metabox',
 	'title'			 => __('Test Metabox', 'cmb2'),
@@ -38,7 +39,7 @@ Now, create your columns like this:
 
 ```php
 if(!is_admin()){
-   return;
+	return;
 }
 $cmb2Grid = new \Cmb2Grid\Grid\Cmb2Grid($cmb);
 $row = $cmb2Grid->addRow();
@@ -62,11 +63,15 @@ $row->addColumns(array(
 - You have to put the fields in the columns in the same order they were created
 - You can follow exactly what is in [Test/Test.php](https://github.com/origgami/CMB2-grid/blob/master/Test/Test.php) file to see it in action
 
+
 ## Screenshots
 
 **This is what you get using columns**
 
-![Cmb2 Grid with bootstrap columns](https://raw.githubusercontent.com/origgami/CMB2-grid/master/assets/imgs/screenshot1.jpg)
+![Image](assets/imgs/screenshot1.jpg)
+
+
+
 
 
 
