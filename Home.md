@@ -68,7 +68,7 @@ $row->addColumns(array(
 
 **This is what you get using columns**
 
-![Image](assets/imgs/screenshot1.jpg)
+![Image](https://github.com/origgami/CMB2-grid/blob/master/assets/imgs/screenshot1.jpg)
 
 
 
