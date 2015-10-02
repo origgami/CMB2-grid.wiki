@@ -1,4 +1,4 @@
-Now you can setup rows and columns with group fields too
+Now you can setup rows and columns even on fields too
 
 ```php
 <?php
