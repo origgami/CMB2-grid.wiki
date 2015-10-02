@@ -1,4 +1,5 @@
-Now you can setup rows and columns even on group fields too
+Now you can setup rows and columns even on group fields too.
+First Create your cmb2 metabox with group fields like you are used to:
 
 ```php
 <?php
@@ -43,7 +44,12 @@ Now you can setup rows and columns even on group fields too
 				'id'			 => 'description',
 				'type'			 => 'textarea_small',
 			));
+```
 
+Now pay attention to the **addCmb2GroupGrid()** method
+
+
+```php
 			if (!is_admin()) {
 				return;
 			}
