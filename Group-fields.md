@@ -2,7 +2,7 @@ Now you can setup rows and columns even on group fields too.
 First Create your cmb2 metabox with group fields like you are used to:
 
 ```php
-$prefix	   = '_yourprefix_group_';
+$prefix = '_yourprefix_group_';
 
 $cmb_group = new_cmb2_box(array
 (
@@ -11,14 +11,14 @@ $cmb_group = new_cmb2_box(array
     'object_types' => array('page',),
 ));
 
-$field1		 = $cmb_group->add_field(array
+$field1 = $cmb_group->add_field(array
 (
     'name' => __('Test Text', 'cmb2'),
     'desc' => __('field description (optional)', 'cmb2'),
     'id'   => $prefix . 'text',
     'type' => 'text',
 ));
-$field2		 = $cmb_group->add_field(array
+$field2	= $cmb_group->add_field(array
 (
     'name' => __('Test Text Small', 'cmb2'),
     'desc' => __('field description (optional)', 'cmb2'),
@@ -27,7 +27,7 @@ $field2		 = $cmb_group->add_field(array
 ));
 
 // $group_field_id is the field id string, so in this case: $prefix . 'demo'
-$group_field_id	 = $cmb_group->add_field(array
+$group_field_id = $cmb_group->add_field(array
 (
     'id'      => $prefix . 'demo',
     'type'    => 'group',
