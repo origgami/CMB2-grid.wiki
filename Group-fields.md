@@ -58,28 +58,23 @@ Now pay attention to the **addCmb2GroupGrid()** method
 
 
 ```php
-			if (!is_admin()) {
-				return;
-			}
+if (!is_admin())
+{
+    return;
+}
 
-			//Create a default grid
-			$cmb2Grid = new \Cmb2Grid\Grid\Cmb2Grid($cmb_group);
+// Create a default grid
+$cmb2Grid = new \Cmb2Grid\Grid\Cmb2Grid($cmb_group);
 
-			//Create now a Grid of group fields
-			$cmb2GroupGrid	 = $cmb2Grid->addCmb2GroupGrid($group_field_id);
-			$row			 = $cmb2GroupGrid->addRow();
-			$row->addColumns(array(
-				$gField1, $gField2
-			));
+// Create now a Grid of group fields
+$cmb2GroupGrid = $cmb2Grid->addCmb2GroupGrid($group_field_id);
+$row           = $cmb2GroupGrid->addRow();
+$row->addColumns(array($gField1, $gField2));
 
-			//Now setup your columns like you generally do, even with group fields
-			$row = $cmb2Grid->addRow();
-			$row->addColumns(array(
-				$field1, $field2
-			));
-			$row = $cmb2Grid->addRow();
-			$row->addColumns(array(
-				$cmb2GroupGrid // Can be $group_field_id also
-			));
-?>
+// Now setup your columns like you generally do, even with group fields
+$row = $cmb2Grid->addRow();
+$row->addColumns(array($field1, $field2));
+
+$row = $cmb2Grid->addRow();
+$row->addColumns(array($cmb2GroupGrid)); // Can be $group_field_id also
 ````
