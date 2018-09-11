@@ -3,6 +3,7 @@ First Create your cmb2 metabox with group fields like you are used to:
 
 ```php
 $prefix	   = '_yourprefix_group_';
+
 $cmb_group = new_cmb2_box(array
 (
     'id'           => $prefix . 'metabox',
